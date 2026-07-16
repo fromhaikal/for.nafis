@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Nafis! 🎂✨</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Gift Box Opening Screen -->
+    <div class="gift-opening-screen" id="giftOpeningScreen">
+        <div class="gift-container">
+            <div class="gift-box" id="giftBox">
+                <div class="gift-box-content">
+                    <div class="gift-bow"></div>
+                    <div class="gift-ribbon-h"></div>
+                    <div class="gift-ribbon-v"></div>
+                </div>
+            </div>
+            <p class="gift-text">Tap untuk membuka kado ✨</p>
+        </div>
+        <div class="particle-container" id="particleContainer"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent" style="display: none;">
+        <!-- Audio Player -->
+        <audio id="bgMusic" preload="auto">
+            <source src="assets/music/music.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Music Control Button -->
+        <button class="music-control" id="musicControl" title="Toggle Music">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            </svg>
+        </button>
+
+        <!-- Section 1: Opening/Sapaan -->
+        <section class="section opening-section" id="section1">
+            <div class="section-wrapper">
+                <div class="opening-content">
+                    <div class="hero-image-container animate-fade-in">
+                        <img src="assets/images/hero-photo.jpeg" alt="Hero Photo" class="hero-image">
+                    </div>
+                    <div class="opening-text animate-text-reveal">
+                    <h1 class="title-main">Happy Birthday, Nafis 🎂✨</h1>
+                    <p class="subtitle">Hari ini spesial buat orang yang berarti banget buat kami. Kadang semuanya terasa berat, tapi kehadiran dan tawamu selalu bikin semua terasa lebih ringan. Makasih udah selalu ada, makasih udah tetap bertahan sejauh ini..</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Yang Orang Lihat dari Kamu (Ceria) -->
+        <section class="section happy-moments-section" id="section2">
+            <div class="section-wrapper">
+                <h2 class="section-title animate-slide-up">Nafis Yang Kami Kenal ✨</h2>
+                <p class="section-subtitle animate-slide-up">Penuh tawa, hangat, punya cara unik bikin orang merasa diterima, selalu ada ketika dibutuhkan</p>
+                
+                <div class="gallery-container">
+                    <div class="gallery-grid" id="happyGallery">
+                        <!-- Gallery items will be populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Transisi Tone (Personal & Dalam) -->
+        <section class="section personal-section" id="section3">
+            <div class="section-wrapper">
+                <div class="personal-content animate-fade-in">
+                    <h2 class="section-title personal-title">Tapi kami juga tahu ada hal-hal yang tidak terlihat...</h2>
+                    <div class="personal-message">
+                        <p>Malam yang panjang, pikiran yang tidak pernah berhenti, sedih yang datang tanpa diundang, kekhawatiran yang berbisik saat dunia sepi. Kami tahu itu semua.</p>
+                        <p>Dan kami ingin kamu tahu: kamu tidak sendirian. Apa pun yang kamu rasakan, betapa pun beratnya—kami di sini. Bukan karena kamu harus kuat, tapi karena kamu memang berharga, bahkan saat-saat ketika kamu merasa tidak.</p>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="float-element element-1"></div>
+                    <div class="float-element element-2"></div>
+                    <div class="float-element element-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Kenangan Bareng Teman-Teman -->
+        <section class="section memories-section" id="section4">
+            <div class="section-wrapper">
+                <h2 class="section-title animate-slide-up">Kenangan Bersama Nafis 📸</h2>
+                <p class="section-subtitle animate-slide-up">Setiap momen adalah keberuntuungan, setiap tawa adalah hadiah yang kami hargai</p>
+                
+                <div class="memories-carousel" id="memoriesCarousel">
+                    <!-- Memories will be populated by JS -->
+                </div>
+
+                <!-- Video Section -->
+                <div class="video-section animate-fade-in">
+                    <h3 class="video-title">Deep Memory with u 🎥</h3>
+                    <div class="video-container">
+                        <video id="videoPlayer" controls>
+                            <source src="assets/videos/hero-video.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Nafis Saat Sendiri -->
+        <section class="section alone-moments-section" id="section5">
+            <div class="section-wrapper">
+                <div class="flowers-container" id="flowersContainer"></div>
+                
+                <h2 class="section-title animate-slide-up">Nafis Saat Sendiri 🌸</h2>
+                <p class="section-subtitle animate-slide-up">Momen ketika kamu sendiri adalah momen yang paling penting bagi kami</p>
+                
+                <div class="alone-moments-gallery">
+                    <div class="alone-moment animate-fade-in">
+                        <img src="assets/images/nafis-alone-1.jpeg" alt="Nafis sendiri">
+                    </div>
+                    <div class="alone-moment animate-fade-in">
+                        <img src="assets/images/nafis-alone-2.jpeg" alt="Nafis saat sendiri">
+                    </div>
+                    <div class="alone-moment animate-fade-in">
+                        <img src="assets/images/nafis-alone-3.jpeg" alt="Nafis malam hari">
+                    </div>
+                </div>
+
+                <!-- Alone Moment Message -->
+                <div class="alone-moment-message animate-fade-in">
+                    <h3 class="message-title">Untuk Momen-Momen Ketika Kamu Sendiri...</h3>
+                    <div class="message-content">
+                        <p>Kami tahu ada malam-malam ketika kamu sendirian dengan pikiran-pikiranmu. Ada waktu ketika dunia terasa terlalu berat, ketika suara di kepalamu terlalu keras, ketika kesepian menyentuh hatimu lebih dalam daripada yang ingin kamu akui.</p>
+                        
+                        <p class="message-highlight">Tapi ingin kami katakan sesuatu yang sangat penting: <strong>Kamu tidak sendirian, Nafis.</strong></p>
+                        
+                        <p>Bahkan saat kamu menganggap dirimu sendiri, kami ada. Dalam hati kami, nama kamu ada. Di pikiran kami, wajahmu ada. Dalam doa-doa kami, kebahagiaan kamu ada.</p>
+                        
+                        <p>Kamu adalah alasan kami tersenyum. Kamu adalah orang yang membuat kami ingin menjadi lebih baik. Kamu adalah hadiah yang kami syukuri setiap hari. Dan ketika kamu sendiri, perlu kamu ketahui bahwa ada orang-orang yang akan memilih menemanmu—memilih kamu—berkali-kali, selamanya.</p>
+                        
+                        <p class="message-highlight"><strong>Terima kasih telah membiarkan kami menjadi bagian dari cerita kesendirianmu, dan mengubahnya menjadi cerita tentang persahabatan yang indah.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Penutup -->
+        <section class="section closing-section" id="section6">
+            <div class="section-wrapper">
+                <div class="closing-content animate-fade-in">
+                    <h2 class="closing-title">Ada satu hal yang ingin kami katakan...</h2>
+                    <p class="closing-message">Nafis, kamu bukan sendirian. Dalam setiap tawa dan setiap air mata, dalam kesuksesan dan kegagalan, dalam hari-hari cerah dan malam yang gelap—kami ada. Untuk mendengarkan, untuk mendukung, untuk sekadar duduk bersama. Itu adalah arti sejati dari persahabatan.</p>
+                    <p class="closing-message" style="margin-top: 2rem;">Terima kasih telah membiarkan kami menjadi bagian dari cerita hidupmu. Semoga tahun ini membawa lebih banyak kedamaian, lebih banyak tawa yang tulus, dan kesadaran bahwa kamu benar-benar layak dicintai. Selamat ulang tahun, sahabat. Kami bangga memilikimu. 💝</p>
+                    <p> Dulu waktu maba, kamu bahkan gak kebayang bakal sampai semester 5. Sekarang kamu di sini, masih berdiri, masih berjuang. Itu bukti kamu lebih kuat dari yang kamu kira.
+Kita masuk sama-sama, jadi lulus juga harus sama-sama. Mungkin sekarang kita sibuk sama urusan masing-masing, tapi jangan lupa — tujuan kita tetap satu. Semangat, sampai ketemu di garis finish yang sama.</p>
+                    <button class="hug-button" id="hugButton">💝 dari haikal ur best friends</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal for Images -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-content">
+                <img id="lightboxImage" src="" alt="">
+                <p id="lightboxCaption" class="lightbox-caption"></p>
+                <button class="lightbox-close" id="lightboxClose">&times;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
